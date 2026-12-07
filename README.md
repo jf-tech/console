@@ -13,7 +13,9 @@
 
 ![](./demo_games/pushly/resources/pushly.gif)
 
-- Sudoku (`go run ./demo_games/sudoku`) — Easy / Medium / Hell
+- Sudoku
+
+![](./demo_games/sudoku/resources/sudoku.gif)
 
 ### Game engine `cgame` demos:
 
