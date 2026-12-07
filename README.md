@@ -13,6 +13,8 @@
 
 ![](./demo_games/pushly/resources/pushly.gif)
 
+- Sudoku (`go run ./demo_games/sudoku`) — Easy / Medium / Hell
+
 ### Game engine `cgame` demos:
 
 - Gravity (Gravity Animation + Collision Detection)
